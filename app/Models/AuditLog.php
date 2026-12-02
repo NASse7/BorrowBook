@@ -1,7 +1,6 @@
 <?php
 
 namespace App\Models;
-//hell nahh
 use Illuminate\Database\Eloquent\Model;
 
 class AuditLog extends Model
@@ -11,8 +10,8 @@ class AuditLog extends Model
 
     public function actor()
     {
-        return $this->belongsTo(User::class, 'actor_id');
-         //fuckk yooouu
+        return $this->belongsTo(User::class, 'user_id');
+
         
     }
 }
